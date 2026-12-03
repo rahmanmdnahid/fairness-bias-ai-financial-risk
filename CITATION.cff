@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it as follows."
+title: "Fairness and Bias in AI-Based Financial Risk Assessment"
+type: software
+authors:
+  - family-names: "Rahman"
+    given-names: "Md Nahid"
+version: 1.0.0
+date-released: 2026-12-01
